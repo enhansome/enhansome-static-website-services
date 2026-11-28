@@ -21,7 +21,7 @@
                 "open_issues": 130,
                 "owner": "giscus",
                 "repo": "giscus",
-                "stars": 12246,
+                "stars": 12250,
                 "topics": [
                   "blog",
                   "comment-system",
@@ -82,7 +82,7 @@
                 "open_issues": 133,
                 "owner": "eduardoboucas",
                 "repo": "staticman",
-                "stars": 2449,
+                "stars": 2450,
                 "topics": [
                   "hugo",
                   "jekyll",
@@ -218,7 +218,7 @@
             "language": "JavaScript",
             "license": "Apache-2.0",
             "last_commit": "2026-06-28T18:05:03Z",
-            "open_issues": 40,
+            "open_issues": 41,
             "owner": "nextapps-de",
             "repo": "flexsearch",
             "stars": 13822,
@@ -260,7 +260,7 @@
             "open_issues": 14,
             "owner": "lucaong",
             "repo": "minisearch",
-            "stars": 6214,
+            "stars": 6215,
             "topics": [
               "autocomplete",
               "autosuggestion",
@@ -511,7 +511,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:48:56.483Z",
+    "last_updated": "2026-11-28T21:48:51.796Z",
     "original_repository_info": {
       "archived": true,
       "description": "📄 🛠 A curated list of awesome static websites services",
