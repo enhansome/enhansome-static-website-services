@@ -143,10 +143,10 @@
                     "language": "TypeScript",
                     "license": "MIT",
                     "last_commit": "2024-08-15T15:04:06Z",
-                    "open_issues": 174,
+                    "open_issues": 173,
                     "owner": "utterance",
                     "repo": "utterances",
-                    "stars": 9709,
+                    "stars": 9710,
                     "topics": [
                       "blog",
                       "comments",
@@ -292,7 +292,7 @@
             "open_issues": 3,
             "owner": "tinysearch",
             "repo": "tinysearch",
-            "stars": 2981,
+            "stars": 2982,
             "topics": [
               "bloom-filter",
               "elasticlunr",
@@ -322,7 +322,7 @@
             "open_issues": 5,
             "owner": "bevacqua",
             "repo": "fuzzysearch",
-            "stars": 2737,
+            "stars": 2736,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:00.363Z"
@@ -389,7 +389,7 @@
             "open_issues": 0,
             "owner": "itemsapi",
             "repo": "itemsjs",
-            "stars": 411,
+            "stars": 410,
             "topics": [
               "aggregations",
               "faceted-search",
@@ -511,7 +511,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:52:18.389Z",
+    "last_updated": "2026-12-01T04:49:54.774Z",
     "original_repository_info": {
       "archived": true,
       "description": "📄 🛠 A curated list of awesome static websites services",
